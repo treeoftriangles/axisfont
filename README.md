@@ -8,6 +8,8 @@ Custom lowercase letters, completely redesigned icons for better clarity and loo
   </tr>
 </table>
 
+[download axisfont.mcm](https://github.com/treeoftriangles/custom-Betaflight-fonts/blob/main/axisfont/axisfont.mcm)
+
 # cleanfont
 More traditional letters, similar icons to axisfont.
 
@@ -17,6 +19,8 @@ More traditional letters, similar icons to axisfont.
     <td><img src="cleanfont/cleanfont_screenshot.png" width="1500"></td>
   </tr>
 </table>
+
+[download cleanfont.mcm](https://github.com/treeoftriangles/custom-Betaflight-fonts/blob/main/cleanfont/cleanfont.mcm)
 
 # thanks
 
